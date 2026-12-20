@@ -119,6 +119,17 @@ There is no central route list. Each feature owns its routes and self-registers.
 **Adding a feature route = edit `module.tsx` and add the module to `registry.ts`.**
 Thin app pages instead go straight into `src/app/routes/main.tsx`.
 
+### App-wide behavior: the module `Provider`
+
+A feature that must act regardless of the current route (e.g. the reminders
+alarm, which rings from any screen) sets `Provider` on its `FeatureModule`.
+`registry.ts` collects them into `featureProviders`, and
+`src/app/providers/feature-providers.tsx` nests them around the shell content in
+`app.tsx` (after the startup animation). Providers are **eager** — they ship in
+the entry chunk — so keep them to a small watcher and `lazy()`-load anything
+heavy they render. Reference: `src/features/reminders/module.tsx` +
+`ui/components/reminder-alarm-provider.tsx`.
+
 ## Pattern: lazy loading + Suspense + error boundary
 
 Every page is `lazy()`-imported so it becomes its own bundle chunk. The shell
