@@ -24,18 +24,18 @@
 
 <!-- AUTO-GENERATED:START -->
 ## Current post-change snapshot
-Captured on **March 13, 2026** from `dist/bundle-stats.html`:
+Captured on **December 20, 2026** from `dist/bundle-stats.html`:
 
-- Entry chunk (`assets/index-CsexGSzK.js`): `280.66 KB raw`, `92.52 KB gzip`, `80.67 KB brotli`
+- Entry chunk (`assets/index-CsexGSzK.js`): `280.66 KB raw`, `92.76 KB gzip`, `80.67 KB brotli`
 - Total initial JS for `/` (entry + home route dependency closure): `286.17 KB raw`
-- Total emitted JS across all chunks: `314.02 KB raw`, `109.92 KB gzip`, `96.04 KB brotli`
+- Total emitted JS across all chunks: `314.02 KB raw`, `110.16 KB gzip`, `96.04 KB brotli`
 - Route-specific lazy chunks emitted: `31`
 
 ## Metrics table
 | Metric | Baseline | Post-change | Delta |
 |---|---:|---:|---:|
 | Entry chunk (raw KB) |  | 280.66 |  |
-| Entry chunk (gzip KB) |  | 92.52 |  |
+| Entry chunk (gzip KB) |  | 92.76 |  |
 | Entry chunk (brotli KB) |  | 80.67 |  |
 | Total initial JS for `/` (raw KB) |  | 286.17 |  |
 | Vendor chunk (raw KB) |  | n/a |  |
