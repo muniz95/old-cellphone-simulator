@@ -8,7 +8,7 @@
     "@types/react": "^18.2.37",
     "@types/react-dom": "^18.2.15",
     "@types/styled-components": "^5.1.9",
-    "i18next": "^23.7.7",
+    "i18next": "^27.2.16",
     "react": "^18.3.1",
     "react-dom": "^18.2.0",
     "react-i18next": "^15.4.1",
