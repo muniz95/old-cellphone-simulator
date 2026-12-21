@@ -1,3 +1,21 @@
 {
-  "title": "Reminders View"
+  "title": "Reminders",
+  "addTitle": "Add new",
+  "viewTitle": "View all",
+  "noteLabel": "Note",
+  "dateLabel": "Date",
+  "timeLabel": "Time",
+  "save": "Save",
+  "erase": "Erase",
+  "empty": "No reminders",
+  "done": "Done",
+  "alarmTitle": "Reminder!",
+  "stop": "Stop",
+  "snooze": "Snooze",
+  "errors": {
+    "emptyText": "Write a note",
+    "textTooLong": "Note is too long",
+    "invalidDateTime": "Invalid date or time",
+    "pastDateTime": "Choose a future time"
+  }
 }

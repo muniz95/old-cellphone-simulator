@@ -1,3 +1,21 @@
 {
-  "title": "Lembretes"
+  "title": "Lembretes",
+  "addTitle": "Adicionar",
+  "viewTitle": "Ver todos",
+  "noteLabel": "Nota",
+  "dateLabel": "Data",
+  "timeLabel": "Hora",
+  "save": "Salvar",
+  "erase": "Apagar",
+  "empty": "Nenhum lembrete",
+  "done": "Concluído",
+  "alarmTitle": "Lembrete!",
+  "stop": "Parar",
+  "snooze": "Soneca",
+  "errors": {
+    "emptyText": "Escreva uma nota",
+    "textTooLong": "Nota muito longa",
+    "invalidDateTime": "Data ou hora inválida",
+    "pastDateTime": "Escolha um horário futuro"
+  }
 }

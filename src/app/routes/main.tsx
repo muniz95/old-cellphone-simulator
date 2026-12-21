@@ -7,7 +7,6 @@ const ChatPage = lazy(() => import('@/app/pages/chat'));
 const CallRegisterPage = lazy(() => import('@/app/pages/call-register'));
 const CallDivertPage = lazy(() => import('@/app/pages/call-divert'));
 const GamesPage = lazy(() => import('@/app/pages/games'));
-const RemindersPage = lazy(() => import('@/app/pages/reminders'));
 
 const routes: RouteObject[] = [
   { path: '/', element: <HomePage /> },
@@ -16,7 +15,6 @@ const routes: RouteObject[] = [
   { path: '/callregister', element: <CallRegisterPage /> },
   { path: '/calldivert', element: <CallDivertPage /> },
   { path: '/games', element: <GamesPage /> },
-  { path: '/reminders', element: <RemindersPage /> },
 ];
 
 export default routes;

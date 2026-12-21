@@ -26,6 +26,12 @@ I opted for use a specific stack in this project, to extend my knowledge both in
 
 Additionally, it is an exercise in understanding how old phones' OS's worked back in the past.
 
+### Architecture
+
+See [`docs/architecture/`](docs/architecture/README.md) for how the project is
+organized — file structure, design patterns, libraries, and the recipe for adding
+new views (screens).
+
 ### Curiosity purposes
 
 I always wondered if tablets existed at that time, how would they look like. Now I can know it.
