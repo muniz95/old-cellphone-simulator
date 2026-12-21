@@ -52,7 +52,7 @@
     "vite": "^8.0.16",
     "vite-plugin-pwa": "^1.3.0",
     "vite-tsconfig-paths": "^5.1.4",
-    "vitest": "^4.1.8"
+    "vitest": "^4.1.11"
   },
   "knip": {
     "ignoreDependencies": [
