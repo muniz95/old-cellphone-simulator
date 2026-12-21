@@ -11,4 +11,5 @@ export const ensureInitialData = async () =>
     currentProfile: defaults.profiles.currentProfile,
     callRecords: [],
     tones: defaults.tones,
+    reminders: [],
   });

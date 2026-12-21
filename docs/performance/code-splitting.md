@@ -26,20 +26,20 @@
 ## Current post-change snapshot
 Captured on **December 20, 2026** from `dist/bundle-stats.html`:
 
-- Entry chunk (`assets/index-CsexGSzK.js`): `280.66 KB raw`, `92.76 KB gzip`, `80.67 KB brotli`
-- Total initial JS for `/` (entry + home route dependency closure): `286.17 KB raw`
-- Total emitted JS across all chunks: `314.02 KB raw`, `110.16 KB gzip`, `96.04 KB brotli`
-- Route-specific lazy chunks emitted: `31`
+- Entry chunk (`assets/index-VH2IOfYY.js`): `285.18 KB raw`, `94.63 KB gzip`, `82.14 KB brotli`
+- Total initial JS for `/` (entry + home route dependency closure): `290.65 KB raw`
+- Total emitted JS across all chunks: `324.67 KB raw`, `115.25 KB gzip`, `100.32 KB brotli`
+- Route-specific lazy chunks emitted: `37`
 
 ## Metrics table
 | Metric | Baseline | Post-change | Delta |
 |---|---:|---:|---:|
-| Entry chunk (raw KB) |  | 280.66 |  |
-| Entry chunk (gzip KB) |  | 92.76 |  |
-| Entry chunk (brotli KB) |  | 80.67 |  |
-| Total initial JS for `/` (raw KB) |  | 286.17 |  |
+| Entry chunk (raw KB) |  | 285.18 |  |
+| Entry chunk (gzip KB) |  | 94.63 |  |
+| Entry chunk (brotli KB) |  | 82.14 |  |
+| Total initial JS for `/` (raw KB) |  | 290.65 |  |
 | Vendor chunk (raw KB) |  | n/a |  |
-| Number of route-specific lazy chunks |  | 31 |  |
+| Number of route-specific lazy chunks |  | 37 |  |
 <!-- AUTO-GENERATED:END -->
 
 ## Runtime verification checklist

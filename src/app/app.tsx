@@ -11,6 +11,7 @@ import Startup from '@/shared/ui/startup';
 import GlobalStyle from '@/shared/styles/global-style';
 import S from '@/app/ui/app-shell';
 import RouteErrorBoundary from '@/app/ui/route-error-boundary';
+import FeatureProviders from '@/app/providers/feature-providers';
 import { useApp } from '@/app/hooks/use-app';
 
 const App = () => {
@@ -31,7 +32,7 @@ const App = () => {
       {firstRender ? (
         <Startup color={color} />
       ) : (
-        <>
+        <FeatureProviders>
           <SignalStatus />
           <S.AppMainContainer>
             <TopBar
@@ -60,7 +61,7 @@ const App = () => {
             isOpen={showModal}
             onAutoClose={handleModalAutoClose}
           />
-        </>
+        </FeatureProviders>
       )}
     </S.AppShell>
   );

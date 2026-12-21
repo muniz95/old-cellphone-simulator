@@ -32,7 +32,6 @@ const legacyMenuEntries: ModuleMenuEntry[] = [
   { path: '/callregister', titleKey: 'callregisterTitle' },
   { path: '/calldivert', titleKey: 'calldivertTitle' },
   { path: '/games', titleKey: 'gamesTitle' },
-  { path: '/reminders', titleKey: 'remindersTitle' },
 ];
 
 const getFeatureMenuEntries = (): ModuleMenuEntry[] =>

@@ -103,6 +103,9 @@ when you have content for it):
      ],
    };
    ```
+   If the feature needs app-wide behavior (something that runs on every screen),
+   also set `Provider` — see
+   [patterns.md](./patterns.md#app-wide-behavior-the-module-provider).
 7. **Register the module** in `src/app/modules/registry.ts`: import it and add it
    to the `featureModules` array. (Routes and the menu entry flow in automatically.)
 8. **i18n** — add the menu `titleKey` (e.g. `widgetTitle`) to
